@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+numpy
+ultralytics
+transformers
+torch
+torchvision
+jupyter
